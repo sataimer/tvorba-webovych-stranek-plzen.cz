@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tvorba-webovych-stranek-plzen.cz/sitemap.xml
